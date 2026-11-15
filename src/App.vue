@@ -1,6 +1,7 @@
 <script setup>
 import AppNavigation from './components/AppNavigation.vue'
 import AboutSection from './components/AboutSection.vue'
+import TechStackSection from './components/TechStackSection.vue'
 </script>
 
 <template>
@@ -14,5 +15,6 @@ import AboutSection from './components/AboutSection.vue'
       </div>
     </section>
     <AboutSection />
+    <TechStackSection />
   </main>
 </template>
