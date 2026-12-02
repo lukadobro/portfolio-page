@@ -1,0 +1,35 @@
+export const projects = [
+  {
+    id: 'bazl',
+    name: 'Ausbildungsfinanzierung – BAZL',
+    category: 'Berufliches Projekt',
+    description: 'Webanwendung zur Beantragung einer Ausbildungsfinanzierung beim BAZL. Der Antragsprozess erfolgt über ein mehrstufiges Formular, dessen Angaben anschliessend zur PDF-Generierung verwendet werden.',
+    role: 'Ich war Hauptentwickler und habe die Umsetzung überwiegend selbstständig durchgeführt. Bei Fragen erhielt ich Unterstützung von erfahrenen Entwicklern.',
+    technologies: ['.NET', 'Vue.js', 'SQL'],
+  },
+  {
+    id: 'doco',
+    name: 'Doco – Document Composer',
+    category: 'Berufliches Projekt',
+    description: 'Anwendung zur Erstellung von Verträgen für verschiedene Anwendungsfälle bei Swisscom. Im Rahmen der Weiterentwicklung wurden bestehende Funktionen angepasst und ältere Komponenten schrittweise modernisiert.',
+    role: 'Ich habe Change Requests umgesetzt und bestehende Seiten modernisiert. Dabei wurden ältere Technologien schrittweise durch Vue.js und .NET ersetzt.',
+    technologies: ['.NET', 'Vue.js'],
+  },
+  {
+    id: 'refdata-simis',
+    name: 'Refdata SIMIS',
+    category: 'Berufliches Projekt',
+    description: 'Webanwendung, über die medizinische Fachpersonen anhand von Barcodes auf Arzneimitteln Informationen zu Medikamenten abrufen können.',
+    role: 'Ich war sowohl an der Initialisierung als auch an der anschliessenden Weiterentwicklung der Anwendung beteiligt.',
+    technologies: ['.NET', 'Vue.js', 'SQL Server'],
+  },
+  {
+    id: 'findly',
+    name: 'findly – BFH Lost & Found',
+    category: 'Studienprojekt',
+    description: 'Im Rahmen eines BFH-Moduls gemeinsam mit drei weiteren Studierenden entwickelte Lost-&-Found-Webanwendung. Nutzer können Meldungen zu verlorenen oder gefundenen Gegenständen erstellen, verwalten und durchsuchen.',
+    role: 'Mitarbeit an der Entwicklung im vierköpfigen Projektteam.',
+    technologies: ['Vue 3', 'Vite', 'JavaScript', 'TypeScript', 'Strapi 5', 'REST-API', 'SQLite'],
+    status: 'Abgeschlossenes Studienprojekt.',
+  },
+]

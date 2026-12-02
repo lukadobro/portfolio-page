@@ -2,6 +2,7 @@
 import AppNavigation from './components/AppNavigation.vue'
 import AboutSection from './components/AboutSection.vue'
 import TechStackSection from './components/TechStackSection.vue'
+import ProjectsSection from './components/ProjectsSection.vue'
 </script>
 
 <template>
@@ -16,5 +17,6 @@ import TechStackSection from './components/TechStackSection.vue'
     </section>
     <AboutSection />
     <TechStackSection />
+    <ProjectsSection />
   </main>
 </template>
