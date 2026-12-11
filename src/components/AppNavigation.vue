@@ -46,6 +46,7 @@ onUnmounted(() => window.removeEventListener('keydown', handleEscape))
         <li><a href="#about" @click="closeMenu">Über mich</a></li>
         <li><a href="#technologies" @click="closeMenu">Technologien</a></li>
         <li><a href="#projects" @click="closeMenu">Projekte</a></li>
+        <li><a href="#contact" @click="closeMenu">Kontakt</a></li>
         <li>
           <a href="https://github.com/lukadobro" target="_blank" rel="noopener noreferrer" @click="closeMenu">
             <svg class="navigation__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">

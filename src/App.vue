@@ -3,6 +3,8 @@ import AppNavigation from './components/AppNavigation.vue'
 import AboutSection from './components/AboutSection.vue'
 import TechStackSection from './components/TechStackSection.vue'
 import ProjectsSection from './components/ProjectsSection.vue'
+import ContactSection from './components/ContactSection.vue'
+import AppFooter from './components/AppFooter.vue'
 </script>
 
 <template>
@@ -18,5 +20,7 @@ import ProjectsSection from './components/ProjectsSection.vue'
     <AboutSection />
     <TechStackSection />
     <ProjectsSection />
+    <ContactSection />
   </main>
+  <AppFooter />
 </template>
