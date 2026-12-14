@@ -5,9 +5,11 @@ import TechStackSection from './components/TechStackSection.vue'
 import DeveloperJourneySection from './components/DeveloperJourneySection.vue'
 import ContactSection from './components/ContactSection.vue'
 import AppFooter from './components/AppFooter.vue'
+import HeroParticles from './components/HeroParticles.vue'
 </script>
 
 <template>
+  <HeroParticles />
   <AppNavigation />
   <main>
     <section id="start" class="hero" aria-labelledby="hero-title">

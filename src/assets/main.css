@@ -18,6 +18,10 @@ body {
   margin: 0;
 }
 
+#app {
+  isolation: isolate;
+}
+
 .hero {
   scroll-margin-top: 6rem;
   display: grid;
