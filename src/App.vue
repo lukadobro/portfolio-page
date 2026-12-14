@@ -2,7 +2,7 @@
 import AppNavigation from './components/AppNavigation.vue'
 import AboutSection from './components/AboutSection.vue'
 import TechStackSection from './components/TechStackSection.vue'
-import ProjectsSection from './components/ProjectsSection.vue'
+import DeveloperJourneySection from './components/DeveloperJourneySection.vue'
 import ContactSection from './components/ContactSection.vue'
 import AppFooter from './components/AppFooter.vue'
 </script>
@@ -19,7 +19,7 @@ import AppFooter from './components/AppFooter.vue'
     </section>
     <AboutSection />
     <TechStackSection />
-    <ProjectsSection />
+    <DeveloperJourneySection />
     <ContactSection />
   </main>
   <AppFooter />
