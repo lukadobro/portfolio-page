@@ -165,13 +165,25 @@ onUnmounted(() => window.removeEventListener('keydown', handleEscape))
 }
 
 @media (width < 48rem) {
+  .navigation {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    grid-template-rows: auto;
+    grid-auto-rows: minmax(0, 1fr);
+    max-height: calc(100dvh - 1px);
+  }
+
+  .navigation__logo {
+    justify-self: start;
+  }
+
   .navigation__toggle {
     display: inline-flex;
   }
 
   .navigation__links {
     display: none;
-    flex-basis: 100%;
+    grid-column: 1 / -1;
     flex-direction: column;
     gap: 0.25rem;
     padding-top: 0.75rem;
@@ -180,10 +192,17 @@ onUnmounted(() => window.removeEventListener('keydown', handleEscape))
 
   .navigation__links--open {
     display: flex;
+    align-self: stretch;
+    overflow-y: auto;
+    overscroll-behavior: contain;
   }
 
   .navigation__links a {
     width: 100%;
+  }
+
+  .navigation__links a:focus-visible {
+    outline-offset: -2px;
   }
 }
 </style>

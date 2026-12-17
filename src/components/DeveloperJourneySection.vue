@@ -1,5 +1,5 @@
 <script setup>
-import { computed, ref, watch } from 'vue'
+import { computed, nextTick, ref, watch } from 'vue'
 import { projects } from '../data/projects.js'
 import PortfolioExport from './PortfolioExport.vue'
 
@@ -15,6 +15,29 @@ const visibleProjects = computed(() =>
     : projects.filter(project => project.category === activeFilter.value),
 )
 const activeStation = ref(projects[0].id)
+
+async function openStation(id, button) {
+  if (id === activeStation.value) return
+
+  const top = button.getBoundingClientRect().top
+  let scrollY = window.scrollY
+  activeStation.value = id
+  await nextTick()
+
+  // Nur die Verschiebung durch das Zuklappen ausgleichen. Eigenes Scrollen hat Vorrang.
+  function keepPosition() {
+    if (activeStation.value !== id || !button.isConnected || window.scrollY !== scrollY) return
+
+    const shift = button.getBoundingClientRect().top - top
+    if (Math.abs(shift) >= 0.5) window.scrollBy({ top: shift, behavior: 'instant' })
+    scrollY = window.scrollY
+    if (button.closest('ul').getAnimations({ subtree: true }).length) {
+      requestAnimationFrame(keepPosition)
+    }
+  }
+
+  keepPosition()
+}
 
 watch(visibleProjects, (visible) => {
   if (!visible.some(project => project.id === activeStation.value)) {
@@ -55,7 +78,7 @@ watch(visibleProjects, (visible) => {
                 type="button"
                 :aria-expanded="activeStation === project.id"
                 :aria-controls="`journey-detail-${project.id}`"
-                @click="activeStation = project.id"
+                @click="openStation(project.id, $event.currentTarget)"
               >
                 <span class="journey__title">{{ project.name }}</span>
                 <span class="journey__subtitle">{{ project.category }}</span>
