@@ -1,6 +1,7 @@
 <script setup>
 import { computed, ref, watch } from 'vue'
 import { projects } from '../data/projects.js'
+import PortfolioExport from './PortfolioExport.vue'
 
 const filters = [
   { label: 'Alle', category: null },
@@ -85,6 +86,7 @@ watch(visibleProjects, (visible) => {
           </div>
         </li>
       </ul>
+      <PortfolioExport />
     </div>
   </section>
 </template>

@@ -1,19 +1,14 @@
+<script setup>
+import { about } from '../data/profile.js'
+</script>
+
 <template>
   <section id="about" class="about" aria-labelledby="about-title">
     <div class="about__container">
       <h2 id="about-title">Über mich</h2>
       <div class="about__text">
-        <p class="about__intro">Softwareentwicklung mit Fokus auf moderne Webanwendungen.</p>
-        <p>
-          Ich bin Full-Stack Developer mit beruflicher Erfahrung in der Entwicklung und
-          Weiterentwicklung von Webanwendungen. Mein technischer Schwerpunkt liegt auf
-          C#, .NET, Vue.js und relationalen Datenbanken.
-        </p>
-        <p>
-          Ich habe sowohl an neuen Anwendungen als auch an der Modernisierung bestehender
-          Systeme mitgearbeitet. Dabei interessieren mich besonders nachvollziehbare
-          Architekturen, wartbarer Code und praxisorientierte Lösungen.
-        </p>
+        <p class="about__intro">{{ about.intro }}</p>
+        <p v-for="paragraph in about.paragraphs" :key="paragraph">{{ paragraph }}</p>
       </div>
     </div>
   </section>

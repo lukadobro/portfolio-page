@@ -1,3 +1,7 @@
+<script setup>
+import { contact } from '../data/profile.js'
+</script>
+
 <template>
   <section id="contact" class="contact" aria-labelledby="contact-title">
     <div class="contact__container">
@@ -11,14 +15,14 @@
         <div class="contact__actions">
           <a
             class="contact__link contact__link--primary"
-            href="https://www.linkedin.com/in/luka-dobrosavljevic-9444713b3/"
+            :href="contact.LinkedIn"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="LinkedIn (öffnet in neuem Tab)"
           >LinkedIn</a>
           <a
             class="contact__link"
-            href="https://github.com/lukadobro"
+            :href="contact.GitHub"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="GitHub (öffnet in neuem Tab)"

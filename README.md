@@ -13,6 +13,7 @@ Erfahrungen, Technologien und ausgewählten Projekte.
 - Vue 3 mit Composition API und Single File Components
 - Vite mit dem Vue-Plugin für Entwicklung und Produktionsbuild
 - JavaScript, HTML5 und CSS3 ohne zusätzliches CSS-Framework
+- jsPDF für die Erstellung von PDF-Dokumenten im Browser
 - Git und GitHub für die Versionsverwaltung
 - GitHub Actions und GitHub Pages für Build und Veröffentlichung
 
@@ -27,6 +28,9 @@ Erfahrungen, Technologien und ausgewählten Projekte.
   eigene Rolle, Technologien und gegebenenfalls den Projektstatus.
 - Projektfilter „Alle“, „Beruflich“ und „Studium“ mit Ergebnisanzahl. Wird die
   aktive Karte ausgefiltert, öffnet sich das erste verbleibende Projekt.
+- PDF-Export mit eigener Projektauswahl. Alle vier Projekte sind vorausgewählt.
+  Mindestens eines muss ausgewählt bleiben. Erst beim Erstellen lädt der Browser
+  jsPDF und erzeugt das Portfolio mit Kurzprofil, Projekten und Kontaktlinks lokal.
 - Dekorativer Canvas-Partikelhintergrund über die gesamte Seite mit dezenter
   Mausinteraktion und unterschiedlicher Intensität je nach Abschnitt.
   Auf kleinen Bildschirmen und Geräten mit grobem Zeiger bleibt er statisch;
@@ -93,7 +97,10 @@ Der Workflow verwendet `contents: read` für den Build sowie `pages: write` und
 src/
   assets/main.css                 Globale Styles
   components/                     Navigation, Inhaltsbereiche, Timeline und Canvas
+    PortfolioExport.vue           Dialog für Projektauswahl und PDF-Download
+  data/profile.js                 Über-mich-Texte und Kontaktlinks für Website und PDF
   data/projects.js                Zentrale Projektdaten
+  utils/generatePortfolioPdf.js   PDF-Layout und Seitenumbrüche
   App.vue                         Seitenaufbau
   main.js                         Einstiegspunkt der Vue-Anwendung
 index.html                        HTML-Einstieg und Hero-Fallback ohne JavaScript
